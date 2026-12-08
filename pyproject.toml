@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jalur-baca"
+version = "0.1.0"
+description = "Jalur Baca — a legitimate escalation ladder for AI-agent web reading: official APIs first, light fetch, search indexes, built-in browser, the user's own browser with rate guards, human takeover. No verification evasion, no routing changes."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "0xSumberRezeki" }]
+keywords = ["ai-agent", "skill", "web-reading", "escalation", "guardrails"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/0xSumberRezeki/jalur-baca"
+Repository = "https://github.com/0xSumberRezeki/jalur-baca"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
