@@ -14,8 +14,8 @@ keywords = ["ai-agent", "skill", "web-reading", "escalation", "guardrails"]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/0xSumberRezeki/jalur-baca"
-Repository = "https://github.com/0xSumberRezeki/jalur-baca"
+Homepage = "https://github.com/sumberrezeki-labs/jalur-baca"
+Repository = "https://github.com/sumberrezeki-labs/jalur-baca"
 
 [tool.ruff]
 line-length = 88
