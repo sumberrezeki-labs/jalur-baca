@@ -33,11 +33,11 @@ python tools/periksa_catatan.py catatan-situs.md
 ## flow.google.com
 
 - **Situs:** flow.google.com
-- **Jalur:** Anak tangga 4 — browser cloud dengan login go.clovera.
+- **Jalur:** Anak tangga 4 — browser cloud dengan login akun pemilik.
 - **Status:** terbuka
 - **Terakhir diverifikasi:** 2026-12-05
 - **Catatan:** Produksi video Flow berjalan dari sini (terverifikasi
-  5 Des 2026, produksi konten #13).
+  5 Des 2026).
 
 ## twitterapi.io (free viewer)
 
@@ -51,11 +51,11 @@ python tools/periksa_catatan.py catatan-situs.md
 ## auth.meta.ai (Vibes)
 
 - **Situs:** auth.meta.ai
-- **Jalur:** Anak tangga 6 — user masuk sendiri dari perangkatnya.
+- **Jalur:** Anak tangga 6 — pemilik masuk sendiri dari perangkatnya.
 - **Status:** tertutup
 - **Terakhir diverifikasi:** 2026-12-01
-- **Catatan:** Domain diblokir kebijakan untuk semua browser Muse;
-  langkah akhir masuk Vibes hanya bisa dari perangkat user sendiri.
+- **Catatan:** Domain diblokir kebijakan untuk semua browser agen;
+  langkah akhir masuk Vibes hanya bisa dari perangkat pemilik sendiri.
 
 ## muse.ai (video)
 
