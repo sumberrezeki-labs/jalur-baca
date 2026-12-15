@@ -9,7 +9,7 @@ description = "Jalur Baca — a legitimate escalation ladder for AI-agent web re
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
-authors = [{ name = "0xSumberRezeki" }]
+authors = [{ name = "I Wayan Desky Arianata" }]
 keywords = ["ai-agent", "skill", "web-reading", "escalation", "guardrails"]
 dependencies = []
 
